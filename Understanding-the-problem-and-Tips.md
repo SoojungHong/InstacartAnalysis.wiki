@@ -23,5 +23,5 @@ df_n = pd.DataFrame(raw_data, columns = ['subject_id','test_id'])
 df_n
 """
 
-4. there are two columns in dataframe called 'member_id' and 'val'. We want to make group using 'member_id' and the value of 'member_id' is list type and the elements in the list is all 'val'. 
-df.groupby('member_id')['val'].apply(lamda x : vals.append())
+4. there are two columns in dataframe called 'member_id' and 'val'. We want to make group using 'member_id' and the value of 'member_id' is list type and the elements in the list is all 'val'.
+ordered_order_train_merged.groupby('order_id')['user_id'].agg({'list':(lambda x: list(x))})
