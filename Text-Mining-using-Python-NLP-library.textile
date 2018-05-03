@@ -2,6 +2,8 @@
 
 [2] http://rwet.decontextualize.com/book/textblob/
 
+[3] https://medium.com/mlreview/topic-modeling-with-scikit-learn-e80d33668730
+
 Terminology 
 **Named Entity Recognition**
 
