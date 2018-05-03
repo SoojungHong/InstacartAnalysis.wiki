@@ -6,6 +6,9 @@
 
 [4] https://nlpforhackers.io/topic-modeling/
 
+[5] TextBlob
+https://textblob.readthedocs.io/en/dev/index.html
+
 
 
 Terminology 
