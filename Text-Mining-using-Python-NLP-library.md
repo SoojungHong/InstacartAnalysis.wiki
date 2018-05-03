@@ -1,5 +1,7 @@
-https://www.datacamp.com/community/blog/text-mining-in-r-and-python-tips
+[1] https://www.datacamp.com/community/blog/text-mining-in-r-and-python-tips
+[2] http://rwet.decontextualize.com/book/textblob/
 
+Terminology 
 **Named Entity Recognition**
 
 Named-entity recognition (NER) (also known as entity identification, entity chunking and entity extraction) is a subtask of information extraction that seeks to locate and classify named entities in text into pre-defined categories such as the names of persons, organizations, locations, expressions of times, quantities, monetary values, percentages, etc.
