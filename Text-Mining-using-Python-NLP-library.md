@@ -11,6 +11,9 @@ Reference
 [5] TextBlob
 https://textblob.readthedocs.io/en/dev/index.html
 
+[6] POS tagger (Part of Speech tagger)
+https://nlpforhackers.io/training-pos-tagger/
+
 
 ========
 
