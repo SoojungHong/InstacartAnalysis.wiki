@@ -27,5 +27,7 @@ And producing an annotated block of text that highlights the names of entities:
 
     [Jim]Person bought 300 shares of [Acme Corp.]Organization in [2006]Time.
 
-POS tagging (Part of Speech tagging) 
+
+**POS tagging (Part of Speech tagging)**
+ 
 > Part-Of-Speech tagging (or POS tagging, for short) is one of the main components of almost any NLP analysis. The task of POS-tagging simply implies labelling words with their appropriate Part-Of-Speech (Noun, Verb, Adjective, Adverb, Pronoun, …).
