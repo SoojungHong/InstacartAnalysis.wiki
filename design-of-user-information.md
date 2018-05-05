@@ -1,4 +1,1 @@
-1. user-frequency table
------------------------------------------------------------------------------------------------------------------
-| user_id | most frequent purchased product | most frequent purchased department | most frequent purchasing time
------------------------------------------------------------------------------------------------------------------
+![](https://docs.google.com/presentation/d/10Lfaf-gxs8YIl_5fccD6iyDl9zoL-ULJk8RwKHv4wNE/edit?usp=sharing)
