@@ -4,3 +4,6 @@ Memory-Based Collaborative Filtering approaches can be divided into two main sec
 
 * Item-Item Collaborative Filtering: “Users who liked this item also liked …”
 * User-Item Collaborative Filtering: “Users who are similar to you also liked …”
+
+Cosine Similarity can be used to measure the similarity of two users. 
+![](https://cdn-images-1.medium.com/max/800/1*73viZlaDodVK3_zBpvjy_g.png)
