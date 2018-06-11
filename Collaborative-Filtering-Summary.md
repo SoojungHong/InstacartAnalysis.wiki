@@ -1,4 +1,4 @@
-**Collaborative Filtering in summary **
+**Collaborative Filtering in summary**
 
 ![](https://cdn-images-1.medium.com/max/800/1*7uW5hLXztSu_FOmZOWpB6g.png)
 
@@ -6,6 +6,7 @@ Memory-Based Collaborative Filtering approaches can be divided into two main sec
 
 * Item-Item Collaborative Filtering: “Users who liked this item also liked …”
 * User-Item Collaborative Filtering: “Users who are similar to you also liked …”
+
 
 
 **Cosine Similarity**
