@@ -7,3 +7,4 @@ Memory-Based Collaborative Filtering approaches can be divided into two main sec
 
 Cosine Similarity can be used to measure the similarity of two users. 
 ![](https://cdn-images-1.medium.com/max/800/1*73viZlaDodVK3_zBpvjy_g.png)
+r of u and i is user u's rating on i-item. 
